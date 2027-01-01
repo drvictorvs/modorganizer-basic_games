@@ -2,6 +2,15 @@
 
 Mod Organizer 2 meta-plugin to make creating game plugins easier and faster.
 
+## drvictorvs game support fork
+
+[Installation, game layouts, testing and rollback](GAME_PLUGINS.md)
+
+This fork adds CONTROL Resonant, Gothic 1 Remake, Divinity Original Sin 2
+Definitive Edition and a Frosty bridge for Dragon Age The Veilguard. It also
+updates Kingdom Come Deliverance II and The Witcher 3. Copy only the files
+listed in the linked guide to keep other installed plugins intact.
+
 ## Why?
 
 In order to create a MO2 game plugin, one must implement the `IPluginGame` interface.
